@@ -93,41 +93,53 @@ cd frontend
 ```
 
 ```bash
-# Install dependencies
-npm install
+# Environment Variables (frontend/.env)
+REACT_APP_BACKEND_URL=http://localhost:8001
 ```
 
 ```bash
-# Start the dev server
-npm run dev
+# Setup & Run
+npm install --global yarn
+```
+
+```bash
+npm config get prefix
+```
+
+```bash
+$env:PATH += ";C:\Users\user-id\AppData\Roaming\npm"
+```
+
+```bash
+yarn install
+```
+```bash
+yarn start
 ```
 
 Frontend dev server: **http://localhost:5173**  
 
  **Access the Application**  
 
-Frontend: **http://localhost:5173**  
-Admin Panel: **http://localhost:5173/admin** (Add & manage recipes)
+Frontend: **http://localhost:3000**  
+
+
 ##  Display
 
+<img width="937" height="776" alt="Screenshot 2025-08-21 070544" src="https://github.com/user-attachments/assets/36fe6743-6090-458f-87f6-ef8d4673cdf6" />
 
-<img width="1868" height="840" alt="Screenshot 2025-08-14 144922" src="https://github.com/user-attachments/assets/6ba6dd43-8cab-4ba8-a216-fb5b11d382e8" />
+<img width="932" height="844" alt="Screenshot 2025-08-21 070621" src="https://github.com/user-attachments/assets/42fdb471-806b-45d9-a66b-85e0907a538a" />
 
+<img width="936" height="756" alt="Screenshot 2025-08-21 070639" src="https://github.com/user-attachments/assets/be8db669-3f73-4cef-ba5d-62e35a5f00a2" />
 
+<img width="904" height="712" alt="Screenshot 2025-08-21 070651" src="https://github.com/user-attachments/assets/063831bf-74c4-4ccb-b2d5-b95f9f1c564b" />
 
+<img width="931" height="710" alt="Screenshot 2025-08-21 070708" src="https://github.com/user-attachments/assets/77a0663e-6856-44cb-8b57-7801a45506d5" />
 
+<img width="710" height="745" alt="Screenshot 2025-08-21 070724" src="https://github.com/user-attachments/assets/b2f78452-ee96-4fa7-a6ae-7f97a4205c1b" />
 
+<img width="418" height="659" alt="Screenshot 2025-08-21 070803" src="https://github.com/user-attachments/assets/091b6498-4577-45a2-9c41-835d79b9ebd4" />
 
-
-
-<img width="1868" height="837" alt="Screenshot 2025-08-14 144946" src="https://github.com/user-attachments/assets/208fdc23-fdea-4cdf-b6c4-5dc7e652e47d" />
-
-<img width="1886" height="824" alt="Screenshot 2025-08-14 145028" src="https://github.com/user-attachments/assets/99cf2f56-999a-4966-a44d-57cf250ea157" />
-
-
-
-
-<img width="1893" height="852" alt="Screenshot 2025-08-14 145104" src="https://github.com/user-attachments/assets/46ab2b57-5f3f-4861-8890-567bc6d8ae74" />
 
 
 
