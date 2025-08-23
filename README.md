@@ -2,7 +2,7 @@
 
 An AI-powered full-stack dermatology companion app that predicts skin conditions from uploaded images, provides personalized recommendations, and offers an interactive chatbot for skincare consultation.
 
-<img width="439" height="620" alt="Screenshot 2025-08-14 135445" src="https://github.com/user-attachments/assets/5173e360-c459-48bf-9890-74ae2251dbb5" />
+
 
 ---
 
