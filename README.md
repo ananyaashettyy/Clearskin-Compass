@@ -100,20 +100,13 @@ REACT_APP_BACKEND_URL=http://localhost:8001
 ```bash
 # Setup & Run
 npm install --global yarn
-```
 
-```bash
 npm config get prefix
-```
 
-```bash
 $env:PATH += ";C:\Users\user-id\AppData\Roaming\npm"
-```
 
-```bash
 yarn install
-```
-```bash
+
 yarn start
 ```
 
