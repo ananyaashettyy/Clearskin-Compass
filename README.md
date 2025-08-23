@@ -1,4 +1,4 @@
-#  Ananya Recipes
+#  ClearSkin Compass
 
 An AI-powered full-stack dermatology companion app that predicts skin conditions from uploaded images, provides personalized recommendations, and offers an interactive chatbot for skincare consultation.
 
