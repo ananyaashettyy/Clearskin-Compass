@@ -20,7 +20,7 @@ An AI-powered full-stack dermatology companion app that predicts skin conditions
 
 ##  Tech Stack
 
-- **Frontend:**
+### Frontend
 - *Framework:* React 19 (with hooks)
 - Vite + React (TypeScript/JavaScript)
 - **Backend:** Node.js, Express
