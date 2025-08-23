@@ -20,12 +20,19 @@ An AI-powered full-stack dermatology companion app that predicts skin conditions
 
 ##  Tech Stack
 
-### Frontend
-- *Framework:* React 19 (with hooks)
-- Vite + React (TypeScript/JavaScript)
-- **Backend:** Node.js, Express
-- **Uploads:** Multer (local disk; cloud planned)
-- **Styling:** CSS 
+### Frontend (React)
+- **Framework:** React 19 (with hooks)
+- **UI Components:** shadcn/ui + lucide-react icons
+- **Styling:** Tailwind CSS (custom medical theme)
+- **HTTP Client:** Axios
+- **Routing:** React Router DOM
+
+### Backend (FastAPI)
+- **Framework:** FastAPI (async/await for speed)
+- **Database:** MongoDB (Motor async driver + PyMongo)
+- **AI Integration:** emergentintegrations library (Dr. SkinBot chatbot)
+- **Image Processing:** Pillow (PIL)
+- **File Uploads:** FastAPI with validation
 
 
 
@@ -37,10 +44,10 @@ An AI-powered full-stack dermatology companion app that predicts skin conditions
 
 ```bash
 
-git clone https://github.com/ananyaashettyy/ananya-recipes.git
+git clone https://github.com/ananyaashettyy/Clearskin-Compass.git
 ```
 ```bash
-cd ananya-recipes
+cd Clearskin-Compass
 ```
 
 ### 2️. Backend setup
@@ -55,16 +62,27 @@ npm init -y
 ```
 
 ```bash
-# Install dependencies
-npm install express cors body-parser multer dotenv
+# Environment Variables (backend/.env)
+MONGO_URL=""
+DB_NAME=""
+CORS_ORIGINS=""
+EMERGENT_LLM_KEY=
+
 ```
 
 
 ```bash
-# Start the server
-node server.js
-# or if you have nodemon
-npx nodemon server.js
+# Setup & Run
+python -m venv venv
+
+venv\Scripts\activate
+
+pip install -r requirements.txt
+
+pip install emergentintegrations --extra-index-url https://d33sy5i8bnduwe.cloudfront.net/simple/
+
+uvicorn server:app --host 0.0.0.0 --port 8001 --reload
+
 ```
 
 Backend runs by default at: **http://localhost:5000**  
