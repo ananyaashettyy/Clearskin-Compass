@@ -57,11 +57,6 @@ cd backend
 ```
 
 ```bash
-# Initialize if needed
-npm init -y
-```
-
-```bash
 # Environment Variables (backend/.env)
 MONGO_URL=""
 DB_NAME=""
@@ -85,7 +80,7 @@ uvicorn server:app --host 0.0.0.0 --port 8001 --reload
 
 ```
 
-Backend runs by default at: **http://localhost:5000**  
+Backend runs by default at: **http://localhost:8001**  
 
 ---
 
