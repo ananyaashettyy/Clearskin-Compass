@@ -117,7 +117,7 @@ yarn install
 yarn start
 ```
 
-Frontend dev server: **http://localhost:5173**  
+
 
  **Access the Application**  
 
